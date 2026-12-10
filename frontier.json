@@ -1,0 +1,12 @@
+{
+  "slug": "spokane-audit",
+  "nodeId": "spokane-audit",
+  "title": "Spokane spending audit",
+  "shortLabel": "Spokane audit",
+  "question": "Where does Spokane's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-spokane-audit",
+  "benchmarkToolsSha": null
+}
